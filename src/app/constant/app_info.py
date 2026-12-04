@@ -13,4 +13,4 @@ class AppInfo:
     """Package version metadata, updated by the release workflow."""
 
     VERSION: Final[str] = "26.0.31"
-    VERSION_BUILD_DATE_TIME: Final[str] = "December 3 2026 09:13:45 MST"
+    VERSION_BUILD_DATE_TIME: Final[str] = "December 4 2026 14:47:01 MST"

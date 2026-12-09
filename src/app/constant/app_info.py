@@ -12,5 +12,5 @@ from typing import Final
 class AppInfo:
     """Package version metadata, updated by the release workflow."""
 
-    VERSION: Final[str] = "26.0.31"
-    VERSION_BUILD_DATE_TIME: Final[str] = "December 7 2026 15:37:21 MST"
+    VERSION: Final[str] = "26.0.32"
+    VERSION_BUILD_DATE_TIME: Final[str] = "December 8 2026 17:56:41 MST"

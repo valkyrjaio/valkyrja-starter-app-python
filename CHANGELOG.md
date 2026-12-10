@@ -1,6 +1,11 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/project-template-python/compare/v26.0.32...26.x)
+## [Unreleased](https://github.com/valkyrjaio/project-template-python/compare/v26.0.33...26.x)
+
+## [v26.0.33](https://github.com/valkyrjaio/project-template-python/compare/v26.0.32...v26.0.33) - 2026-12-09
+
+* [Workflow] ci: Update .github workflow refs to v26.26.9 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/valkyrja-starter-app-python/pull/105
+* [Dependency] build: Update Python dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/valkyrja-starter-app-python/pull/106
 
 ## [v26.0.32](https://github.com/valkyrjaio/project-template-python/compare/v26.0.31...v26.0.32) - 2026-12-08
 

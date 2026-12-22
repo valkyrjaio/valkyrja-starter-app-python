@@ -1,6 +1,11 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/project-template-python/compare/v26.0.39...26.x)
+## [Unreleased](https://github.com/valkyrjaio/project-template-python/compare/v26.0.40...26.x)
+
+## [v26.0.40](https://github.com/valkyrjaio/project-template-python/compare/v26.0.39...v26.0.40) - 2026-12-22
+
+* [Dependency] build: Update Python dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/valkyrja-starter-app-python/pull/131
+* [Dependency] build: Update Python dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/valkyrja-starter-app-python/pull/132
 
 ## [v26.0.39](https://github.com/valkyrjaio/project-template-python/compare/v26.0.38...v26.0.39) - 2026-12-19
 

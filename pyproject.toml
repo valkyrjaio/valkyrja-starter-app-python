@@ -1,6 +1,6 @@
 [project]
 name = "valkyrja-application"
-version = "26.0.42"
+version = "26.0.43"
 description = "Starter application template for building on the Valkyrja Python framework"
 readme = "README.md"
 license = "MIT"
